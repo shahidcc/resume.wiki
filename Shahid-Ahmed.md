@@ -16,6 +16,13 @@ Passionate technology leader. Hands-on computer buff for 20+ years with last 14 
   - Agile, CI/CD, source control, code review, security analysis, risk mitigation, budgeting, project planning  
 - Managing social system 
   - Leadership, Marketing, Digital Ops, Customer Experience, Field Support, Product Development, Peers, yeasayers and naysayers 
+
+### TECHNOLOGIES 
+
+- AWS cloud stack, Java, Go, Python, Spring, NodeJS, React Native  
+- Microservices, Docker, Apache Hadoop, Spark, Kafka, NoSQL, Redshift    
+- DevOps, Security, CI/CD etc. 
+
 ### EXPERIENCE 
 #### Assoc. Director/Sr. Manager Engineering - _Verizon_ 
 Oct 2011 – Mar 2019 
@@ -100,12 +107,6 @@ Built #MIN/#BAL app, the company's first automated customer call support system
 - Used by 20+ million mobile customers every month. 
 - Deflected 1+ billion calls to call-center reps  
 - Saved the company $200+  million dollars in its lifetime
-
-### TECHNOLOGIES 
-
-- AWS cloud stack, Java, Go, Python, Spring  
-- Microservices, Docker, Apache Hadoop, Spark, Kafka,   
-- NoSQL, DevSecOps, CI/CD etc. 
 
 
 ### EDUCATION /CERTIFICATION 
