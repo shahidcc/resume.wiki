@@ -19,8 +19,9 @@ Passionate technology leader. Hands-on computer buff for 20+ years with last 14 
 
 ### TECHNOLOGIES 
 
-- AWS cloud stack, Java, Go, Python, Spring, NodeJS, React Native  
-- Microservices, Docker, Apache Hadoop, Spark, Kafka, NoSQL, Redshift    
+- AWS cloud stack, Java, Go, Python, Spring, NodeJS, React Native, iOS and Android  
+- Microservices, Docker, Apache Hadoop, Spark, Kafka, NoSQL, Redshift 
+- TensorFlow, Keras, Pandas    
 - DevOps, Security, CI/CD etc. 
 
 ### EXPERIENCE 
