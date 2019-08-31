@@ -1,12 +1,12 @@
 Passionate technology leader. Hands-on computer buff for 20+ years with last 14 years at Verizon.
-- Expertise in AWS cloud, Big data, carrier-grade app development etc. with hands-on skills in Java, Go, Python etc. 
+- Expertise in AWS & Google cloud, Big data, carrier-grade apps etc. with hands-on skills in Java, Go, Python etc. 
 - Developed applications that served more than a billion customer requests
 - Built teams from ground up to build large-scale systems and provide carrier-grade services
 - Provided thought leadership on cloud, big data, machine learning and digital transformation 
 
 ### CORE COMPETENCIES 
 - Technology management
-  - AWS Cloud, Big data, Machine Learning  
+  - AWS & Google Cloud, Big data, Machine Learning  
   - Massively scalable mobile and web app development
   - DevOps, Security, Agile 
   - Digital Transformation
@@ -19,8 +19,8 @@ Passionate technology leader. Hands-on computer buff for 20+ years with last 14 
 
 ### TECHNOLOGIES 
 
-- AWS cloud stack, Java, Go, Python, Spring, NodeJS, React Native, iOS and Android  
-- Microservices, Docker, Apache Hadoop, Spark, Kafka, NoSQL, Redshift 
+- AWS & Google cloud stack, Java, Go, Python, Spring, NodeJS, React Native, iOS and Android  
+- Microservices, Docker, Kubernetes, Apache Hadoop, Spark, Kafka, NoSQL, Redshift 
 - TensorFlow, Keras, Pandas    
 - DevOps, Security, CI/CD etc. 
 
@@ -28,13 +28,13 @@ Passionate technology leader. Hands-on computer buff for 20+ years with last 14 
 #### Assoc. Director/Sr. Manager Engineering - _Verizon_ 
 Oct 2011 – Mar 2019 
 
-Led Big Data team to setup a multi-tiered data lake in AWS used by different enterprise teams to analyze sales trends, customer insights, application behavior etc. Worked extensively in all phases such as Data Ingestion, Storage, Transformation, Processing, Analysis, etc.
+Led Big Data team to setup a multi-tiered data lake in AWS used by enterprise teams to analyze sales trends, customer insights, application behavior etc. Worked extensively in all phases such as Data Ingestion, Storage, Transformation, Processing, Analysis, etc.
 - Used technologies such as Amazon Kinesis, S3, Redshift, Apache Hadoop, Spark, Kafka, Python, Go, Hive, Amazon EMR, Redshift Spectrum, etc.
 
 
 Led Data Science and App Analytics team to build Machine Learning solutions for company initiatives such as to reduce customer churn from 1.1% to 1%, improve customer adoption rate of value added services by 100%, increase accessory sales by 300% etc. 
 - Regression and Classification problems 
-- Used Python, Keras, TensorFlow, Pandas, Seaborn, Scala 
+- Used Python, Keras, TensorFlow, Pandas, Seaborn, Scala, Google cloud  
 - Increased the customer acceptance rate of a new product offer by 500-800% (from 1-2% to 9-11%)
 
 
